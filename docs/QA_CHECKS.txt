@@ -1,0 +1,145 @@
+My Voice, My Commands — real-browser QA checks
+Run: 2026-12-27T05:16:04.255Z
+Base URL: http://127.0.0.1:5173
+Result: 126 passed, 0 failed
+
+PASS  route / at 1440px loads with title, one h1, no horizontal overflow — title="Try it · My Voice, My Commands" h1=1 scrollWidth=1440 innerWidth=1440
+PASS  route /speakers at 1440px loads with title, one h1, no horizontal overflow — title="Every Speaker · My Voice, My Commands" h1=1 scrollWidth=1440 innerWidth=1440
+PASS  route /how-it-works at 1440px loads with title, one h1, no horizontal overflow — title="How It Works · My Voice, My Commands" h1=1 scrollWidth=1440 innerWidth=1440
+PASS  route /limits at 1440px loads with title, one h1, no horizontal overflow — title="Limits & Responsible Use · My Voice, My Commands" h1=1 scrollWidth=1440 innerWidth=1440
+PASS  no console or page errors at 1440px
+PASS  route / at 1024px loads with title, one h1, no horizontal overflow — title="Try it · My Voice, My Commands" h1=1 scrollWidth=1024 innerWidth=1024
+PASS  route /speakers at 1024px loads with title, one h1, no horizontal overflow — title="Every Speaker · My Voice, My Commands" h1=1 scrollWidth=1024 innerWidth=1024
+PASS  route /how-it-works at 1024px loads with title, one h1, no horizontal overflow — title="How It Works · My Voice, My Commands" h1=1 scrollWidth=1024 innerWidth=1024
+PASS  route /limits at 1024px loads with title, one h1, no horizontal overflow — title="Limits & Responsible Use · My Voice, My Commands" h1=1 scrollWidth=1024 innerWidth=1024
+PASS  no console or page errors at 1024px
+PASS  route / at 768px loads with title, one h1, no horizontal overflow — title="Try it · My Voice, My Commands" h1=1 scrollWidth=768 innerWidth=768
+PASS  route /speakers at 768px loads with title, one h1, no horizontal overflow — title="Every Speaker · My Voice, My Commands" h1=1 scrollWidth=768 innerWidth=768
+PASS  route /how-it-works at 768px loads with title, one h1, no horizontal overflow — title="How It Works · My Voice, My Commands" h1=1 scrollWidth=768 innerWidth=768
+PASS  route /limits at 768px loads with title, one h1, no horizontal overflow — title="Limits & Responsible Use · My Voice, My Commands" h1=1 scrollWidth=768 innerWidth=768
+PASS  no console or page errors at 768px
+PASS  route / at 375px loads with title, one h1, no horizontal overflow — title="Try it · My Voice, My Commands" h1=1 scrollWidth=375 innerWidth=375
+PASS  route /speakers at 375px loads with title, one h1, no horizontal overflow — title="Every Speaker · My Voice, My Commands" h1=1 scrollWidth=375 innerWidth=375
+PASS  route /how-it-works at 375px loads with title, one h1, no horizontal overflow — title="How It Works · My Voice, My Commands" h1=1 scrollWidth=375 innerWidth=375
+PASS  route /limits at 375px loads with title, one h1, no horizontal overflow — title="Limits & Responsible Use · My Voice, My Commands" h1=1 scrollWidth=375 innerWidth=375
+PASS  no console or page errors at 375px
+PASS  route / at 320px loads with title, one h1, no horizontal overflow — title="Try it · My Voice, My Commands" h1=1 scrollWidth=320 innerWidth=320
+PASS  route /speakers at 320px loads with title, one h1, no horizontal overflow — title="Every Speaker · My Voice, My Commands" h1=1 scrollWidth=320 innerWidth=320
+PASS  route /how-it-works at 320px loads with title, one h1, no horizontal overflow — title="How It Works · My Voice, My Commands" h1=1 scrollWidth=320 innerWidth=320
+PASS  route /limits at 320px loads with title, one h1, no horizontal overflow — title="Limits & Responsible Use · My Voice, My Commands" h1=1 scrollWidth=320 innerWidth=320
+PASS  no console or page errors at 320px
+PASS  desktop cold load: first demo action is above the fold at 1440×900 — bottom=377 vh=900
+PASS  desktop cold load: h1 names the product promise — Voice control that learns your voice.
+PASS  desktop cold load: proof shows 152 vs 176 with baseline, 461 takes, CI 5.3–27.8%, all 6 speakers — 152 wrong takes Whisper + the speaker’s own recordings VS 176 wrong takes Whisper small.en alone 13.6% fewer errors than Whisper small.en alone (confidence interval 5.3–27.8%), amo
+PASS  self-hosted fonts are loaded (Fraunces, Public Sans, IBM Plex Mono) — loaded families: Fraunces Variable, Public Sans Variable, IBM Plex Mono
+PASS  mobile cold load (375×812): first demo action is above the fold — bottom=808 vh=812
+PASS  mobile cold load: proof present above the demo — 152 wrong takes Whisper + the speaker’s own recordings VS 176 wrong takes Whisper small.en alone 13.6% fewer errors than
+PASS  mobile nav fits on one row — height=44
+PASS  step 3 empty state teaches the next action
+PASS  empty-state button moves to Step 2
+PASS  error state: Say it without a command shows a recoverable alert
+PASS  error clears after choosing a command
+PASS  individual enroll: Take 01 toggle updates to Remove Take 01
+PASS  individual enroll: step meta shows 1 of 4 enrolled
+PASS  individual remove: Take 01 returns to Enroll Take 01
+PASS  individual remove: step meta returns to 0 of 4 enrolled
+PASS  bulk enroll: 3 suggested takes enrolled and Step 2 opens
+PASS  bulk enroll: Music off is marked as uncovered
+PASS  selecting a command shows its aria-pressed state and idle passage
+PASS  listening state disables controls and announces progress
+PASS  Lights on: generic hears “Lights off” as a confident wrong command
+PASS  Lights on: enrollment hears “Lights on” matched to Take 01
+PASS  Lights on: ring shows 3 of 4 takes enrolled
+PASS  Lights on: result is settled with no correction needed
+PASS  step 3 tab shows 1 reviewed item
+PASS  Lights off: generic hears “Light soft” but is unsure; enrollment corrects to “Lights off”
+PASS  Music on: generic already hears it confidently; enrollment matches Take 03
+PASS  Music off (uncovered): honest fallback on both sides
+PASS  Music off: warning offers correction and enrolling the missing take
+PASS  step 3 tab shows 1 to correct
+PASS  correction card opens with the tried command preselected
+PASS  correction radios change with arrow keys
+PASS  correction radios return with arrow keys
+PASS  saving a correction shows the replay prompt for the corrected command
+PASS  replay after correction is recognized and reviewed — REVIEWED · CORRECT You said “Music off”. With your enrollment and your saved correction, the demo heard “Music off” — correct. No further correction is needed. Replay “Music off” Try another command
+PASS  session log lists all five tries — rows=5
+PASS  session log keeps the fallback row and the corrected row
+PASS  replay from reviewed state creates a sixth try
+PASS  session notes download has the expected filename — my-voice-my-commands-demo-session.txt
+PASS  session notes label the demo as simulated and separate the verified result
+PASS  session notes contain the six logged tries
+PASS  session notes repeat verified facts with denominators
+PASS  reload restores enrolled takes (3 of 4)
+PASS  reload restores the session log (6 tries)
+PASS  reload keeps saved correction coverage for Music off
+PASS  reload keeps the last displayed result passage
+PASS  warning CTA enrolls Take 04 and highlights it
+PASS  after enrolling Take 04, Music off is covered by Take 04
+PASS  after enrolling Take 04, Music off is recognized
+PASS  reset asks for confirmation
+PASS  cancel keeps state intact
+PASS  confirm reset clears takes, log, and storage
+PASS  Speakers: ours-first 152 vs 176 headline — 152 wrong with enrollment. 176 wrong without it.
+PASS  Speakers: four ablations shown in best-first order with direct labels — Whisper + speaker's own record | Whisper small.en alone (word-l | WavLM templates TEMPLATE METHO | Template matching alone TEMPLA
+PASS  Speakers: bar lengths are zero-based (152/461 ≈ 33%) — 0.330, 0.382, 0.603, 0.716
+PASS  Speakers: share toggle updates chart values
+PASS  Speakers: share toggle updates the annotation
+PASS  Speakers: share toggle updates the table column and cells
+PASS  Speakers: M04 row keeps its own denominator (201)
+PASS  Speakers: toggling back restores counts
+PASS  Speakers: CSV download has the expected filename — my-voice-my-commands-torgo-evidence.csv
+PASS  Speakers: CSV contains the exact verified rows and derived shares
+PASS  Speakers: M04 hardest-speaker panel is visible
+PASS  Speakers: boundary link navigates to Limits & Use
+PASS  Limits: storage panel reports the saved demo profile and log
+PASS  Limits: delete removes demo data and confirms
+PASS  Limits: delete disabled again after deletion
+PASS  home reflects deleted storage (0 of 4 enrolled)
+PASS  How It Works: four method tabs, ours first
+PASS  How It Works: tab 1 shows the 152 wrong panel — our approach · 152 wrong of 461 torgo takes
+
+whisper + the speaker's own recordi
+PASS  How It Works: tab 2 shows the 176 wrong panel — baseline · 176 wrong of 461 torgo takes
+
+whisper small.en alone
+
+38.2% of the 46
+PASS  How It Works: tab 3 shows the 278 wrong panel — template method · 278 wrong of 461 torgo takes
+
+wavlm templates
+
+60.3% of the 46
+PASS  How It Works: tab 4 shows the 330 wrong panel — template method · 330 wrong of 461 torgo takes
+
+template matching alone
+
+71.6% o
+PASS  How It Works: ArrowRight moves to Whisper alone
+PASS  How It Works: End moves to Templates alone (330 wrong)
+PASS  How It Works: ArrowLeft wraps to the last tab
+PASS  How It Works: boundary table states no speech model runs in the browser
+PASS  How It Works: CTA navigates to Every Speaker
+PASS  unknown route shows the designed not-found page
+PASS  deep link /speakers loads directly
+PASS  keyboard: first Tab lands on the skip link
+PASS  keyboard: Enter on the skip link moves focus to main
+PASS  keyboard: Tab reaches the Enroll button — Enroll 3 suggested takes
+PASS  keyboard: Enter on Enroll opens Step 2
+PASS  keyboard: Tab reaches the Lights on command button — Lights on Covered by Take 01
+PASS  keyboard: Tab reaches the Say button — Say “Lights on” (simulated)
+PASS  keyboard: Enter on Say produces the enrolled result
+PASS  keyboard: Tab reaches Review in Step 3
+PASS  keyboard: Enter opens the reviewed state
+PASS  keyboard: Shift+Tab returns to the Command step tab — 2 Command Lights on
+PASS  keyboard: Tab reaches the checked correction radio with a visible focus ring on its label — meant-command
+PASS  keyboard: arrow key changes the radio choice
+PASS  keyboard: Enter saves the correction
+PASS  keyboard: every focused control showed a visible focus ring
+PASS  reduced motion: listening dots animation is disabled — animationName=none
+PASS  reduced motion: the flow still completes with a static final result
+PASS  touch targets at 375px on /: all controls at least 32px tall / 24px wide
+PASS  touch targets at 375px on /speakers: all controls at least 32px tall / 24px wide
+PASS  touch targets at 375px on /how-it-works: all controls at least 32px tall / 24px wide
+PASS  touch targets at 375px on /limits: all controls at least 32px tall / 24px wide
+PASS  no third-party or external network requests were made
+PASS  no console or page errors during the whole interactive pass
