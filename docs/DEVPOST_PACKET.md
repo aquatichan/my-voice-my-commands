@@ -288,7 +288,7 @@ Both GIFs were recorded from the real demo in Chrome, scaled to 960px wide, and 
 
 ## 7. Video — not recorded (Aaron's step), script ready
 
-**Status:** No video file exists. Recording and upload are Aaron's steps; nothing was uploaded or published. If the event requires a video, record a screen capture of the live site at 1080p following the shot list below (or reuse the two GIFs with the same narration). Target length: 90 seconds.
+**Status:** No video file exists. Recording and upload are Aaron's steps; no video was uploaded or published. If the event requires a video, record a screen capture of the live site at 1080p following the shot list below (or reuse the two GIFs with the same narration). Target length: 90 seconds.
 
 | Time | Screen state | Cursor action | Narration | On-screen text |
 | --- | --- | --- | --- | --- |
