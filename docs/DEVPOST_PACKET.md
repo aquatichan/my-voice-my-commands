@@ -10,7 +10,7 @@ Prepared 2026-12-27. **Not submitted.** Aaron reviews and approves this packet b
 | Tagline | Voice control that learns your voice. |
 | One-line pitch | Personalized voice commands for people with dysarthria — with the proof, the demo, and the limits on the same site. |
 | Live demo URL | **BLOCKED — not deployed.** Static build and deploy configs are ready (`vercel.json`, `public/_redirects`); deployment needs Aaron's approval and account. Exact commands are in `README.md`. |
-| Repository | No remote URL. Local project: `/Users/aaronqin/.config/freebuff-desktop/local-projects/21994f0a-e02c-4fa7-8c3e-cc25939f99f9` (not a git repository; nothing committed or pushed). |
+| Repository | https://github.com/aquatichan/my-voice-my-commands (public, branch `main`). |
 | Test count | **67 automated tests in 10 files** (Vitest + Testing Library), all passing; plus **126 real-browser checks** in Chrome (`docs/QA_CHECKS.txt`, all passing) and 3 thumbnail checks. Production build passes. |
 | Thumbnail | `docs/assets/thumbnail-1536x1024.png` (1536×1024) |
 
@@ -302,11 +302,11 @@ Both GIFs were recorded from the real demo in Chrome, scaled to 960px wide, and 
 
 ## 8. Live demo URL, deploy status, and local path
 
-**Deploy status: BLOCKED — nothing was deployed or published.** The build is complete and the deploy configuration is ready, but deployment needs Aaron's approval and account credentials, which are not in this workspace. Nothing was uploaded to Vercel, Netlify, GitHub, or Devpost.
+**Deploy status: BLOCKED — the site is not deployed.** The build is complete and the deploy configuration is ready, but deployment needs Aaron's approval and account credentials, which are not in this workspace. The code is in a public GitHub repository; nothing was uploaded to Vercel, Netlify, or Devpost.
 
 - Local project path: `/Users/aaronqin/.config/freebuff-desktop/local-projects/21994f0a-e02c-4fa7-8c3e-cc25939f99f9`
 - Local URL while the dev server runs: `http://127.0.0.1:5173/`
-- Repository URL: none. The folder is not a git repository; no commits, pushes, or remotes exist.
+- Repository URL: https://github.com/aquatichan/my-voice-my-commands (public, branch `main`).
 - Production build: `npm run build` → `dist/` (passes; static files, no environment variables, no server code).
 - Deploy options (Aaron runs one of these after approval; both rewrite all routes to `index.html` so deep links work):
   - Vercel: `npm run build`, then `npx vercel` (or `npx vercel --prod`); `vercel.json` already contains the SPA rewrite.
@@ -345,7 +345,7 @@ Both GIFs were recorded from the real demo in Chrome, scaled to 960px wide, and 
 - [x] 67 automated tests and 126 real-browser checks pass; production build passes; 8-pass QA log written; number/claim audit recorded.
 - [x] AI-use disclosure written (code, tests, copy drafts, assets, and packet drafted with Freebuff under Aaron's direction; research numbers come only from the verified fact card).
 - [ ] **BLOCKED — live demo URL:** not deployed (needs Aaron's approval and account).
-- [ ] **Repository URL:** no git repository or remote (needs Aaron's decision; nothing committed or pushed).
+- [x] **Repository URL:** https://github.com/aquatichan/my-voice-my-commands (public, pushed 2026-12-27).
 - [ ] **Video:** not recorded; timed script and shot list above (Aaron's step if required).
 - [ ] **Devpost submission:** Aaron reviews this packet, uploads the assets, and submits; nothing was submitted by the agent.
 - [ ] **Open item for Aaron:** confirm the current TORGO license text and terms before publishing derived data or using it commercially.
@@ -355,7 +355,7 @@ Both GIFs were recorded from the real demo in Chrome, scaled to 960px wide, and 
 1. Read `docs/FACT_CARD.md`, `docs/QA_LOG.md`, and this packet end to end; approve the wording of the claim and the limits.
 2. Look at the thumbnail (`docs/assets/thumbnail-1536x1024.png`) and the two GIFs; approve them as uploaded.
 3. Confirm the TORGO license wording for the description and footer; the current wording is “academic, non-profit research use” per the brief.
-4. Decide on deployment (Vercel or Netlify commands above) and on whether to initialize a repository and publish it. Both are blocked on your approval and credentials.
+4. Decide on deployment (Vercel or Netlify commands above); it is blocked on your approval and credentials. The repository is already published at https://github.com/aquatichan/my-voice-my-commands.
 5. If the event requires a video, record it from the deployed or local site using section 7; no video exists yet.
 6. Upload the packet fields, `docs/assets/thumbnail-1536x1024.png`, the 13 screenshots, and the two GIFs to Devpost, then submit.
 

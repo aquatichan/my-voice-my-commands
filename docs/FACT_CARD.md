@@ -88,4 +88,4 @@ The home-page three-step loop is a **rule-based simulated fixture** defined in `
 - Exact TORGO license text: the brief says academic/non-profit license; confirm the current license name and terms before redistributing any TORGO-derived data or publishing. The site and packet say "academic, non-profit research use" and flag this for confirmation.
 - Per-speaker error counts for the five speakers other than M04: not in the fact card, so no numbers are shown for them.
 - Exact fusion detail of the personalized approach: not in the fact card, so the site describes only what the fact card states (Whisper plus the speaker's own recordings) and says so.
-- Public hosting URL and GitHub repository URL: not created in this build. Deployment and publication are Aaron's step.
+- Public hosting URL: not created in this build; deployment is Aaron's step. Repository URL: https://github.com/aquatichan/my-voice-my-commands (public, pushed 2026-12-27).

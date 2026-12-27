@@ -6,7 +6,7 @@ An educational prototype and judge-ready evidence packet about personalized voic
 
 In this TORGO prototype test, Whisper plus a speaker's own recordings made **152 wrong takes vs 176** for Whisper small.en alone (word-list constrained), **13.6% fewer errors** (confidence interval **5.3–27.8%**) among **461 TORGO takes** from **6 speakers**, with better-or-equal results for all 6. The hardest speaker, M04, was still wrong on **98 of 201** takes. The browser demo is **simulated** (rule-based fixtures) — no speech model, no TORGO audio, no microphone.
 
-> **Status:** code, tests, screenshots, GIFs, thumbnail, QA log, and Devpost packet are complete and verified locally. **Not deployed, not published, not submitted.** Deployment and submission need Aaron's approval and accounts; see [Deploy](#deploy-blocked-on-approval).
+> **Status:** code, tests, screenshots, GIFs, thumbnail, QA log, and Devpost packet are complete and verified locally. Repository: <https://github.com/aquatichan/my-voice-my-commands>. **Not deployed, not submitted.** Deployment and submission need Aaron's approval and accounts; see [Deploy](#deploy-blocked-on-approval).
 
 ## Quick start
 
@@ -110,7 +110,7 @@ Stack: Vite 8, React 19, React Router 7 (`BrowserRouter`), TypeScript 7, hand-wr
 
 ## Deploy (blocked on approval)
 
-**Nothing has been deployed or published.** The production build and both deploy configs are ready; running a deploy or publishing a repository needs Aaron's approval and credentials.
+**The site is not deployed.** The public repository is <https://github.com/aquatichan/my-voice-my-commands>. The production build and both deploy configs are ready; running a deploy needs Aaron's approval and credentials.
 
 ```bash
 npm run build                  # outputs static dist/
@@ -129,7 +129,7 @@ npx netlify deploy --dir=dist --prod
 
 - Environment variables: **none**.
 - After deploying, run `BASE_URL=https://<your-domain> npm run qa:checks` to re-run the 126 browser checks against the live URL, click through the four routes and a deep link (for example `/speakers`), and confirm the 404 page.
-- Repository: this folder is not a git repository and has no remote. No commits or pushes were made.
+- Repository: <https://github.com/aquatichan/my-voice-my-commands> (public, branch `main`).
 
 ## Limitations and responsible use
 
